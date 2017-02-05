@@ -14,7 +14,7 @@ Rol: Líder del grupo/administración de la configuración.
 Responsabilidades: Muchas ¬¬'
 
 
-**Germán Chica: **
+**Germán Chica:**
 Foto:
 **Biografía: **
 Ingeniero de Sistemas, estudiante de maestría de ingeniería de software. Trabajo en desarrollo de software durante 2 años.
