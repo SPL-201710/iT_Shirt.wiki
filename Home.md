@@ -17,7 +17,7 @@ Responsabilidades: Muchas ¬¬'
 **Germán Chica:**
 Foto:
 **Biografía: **
-Ingeniero de Sistemas, estudiante de maestría de ingeniería de software. Trabajo en desarrollo de software durante 2 años.
+Ingeniero de Sistemas, estudiante de maestría de ingeniería de software. Trabajo en desarrollo de software de 2 años.
 Rol: Líder de la arquitectura/administración de la configuración.
 Responsabilidades: 
 - Evalúa soluciones técnicas.
