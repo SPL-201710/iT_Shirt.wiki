@@ -22,8 +22,8 @@ Rol: Líder de la arquitectura/administración de la configuración.
 Responsabilidades: 
 - Evalúa soluciones técnicas.
 - Desarrolla requerimientos de usuarios y decisiones de arquitectura.
+- Desarrolla arquitecturas de soluciones, estrategias y planes de prueba.- 
 - Lidera la estrategia, diseño e implantación de soluciones
-
 
 **Julian Picón:**
 Rol: Líder de activos/administración de la configuración.
