@@ -22,7 +22,9 @@ Rol: Líder de la arquitectura/administración de la configuración.
 Rol: Líder de activos/administración de la configuración.
 
 **Fabian Triana:**
-Rol: Líder de producto/administración de la configuración.
+Rol: **Líder de producto/administración de la configuración**.
+Biografía: Ingeniero de Sistemas, estudiante de maestría, desarrollador de software con dos años de experiencia en el sector público, aficionado de la tecnología y la innovación.
+ 
 
 Presentación de la familia de productos incluyendo los nuevos elementos encontrados a partir del ejercicio de canvas
 Metodología de desarrollo:
