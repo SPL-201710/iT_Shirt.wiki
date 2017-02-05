@@ -15,7 +15,14 @@ Responsabilidades: Muchas ¬¬'
 
 
 **Germán Chica: **
+Foto:
+**Biografía: **
+Ingeniero de Sistemas, estudiante de maestría de ingeniería de software. Trabajo en desarrollo de software durante 2 años.
 Rol: Líder de la arquitectura/administración de la configuración.
+Responsabilidades: 
+- Evalúa soluciones técnicas.
+- Desarrolla requerimientos de usuarios y decisiones de arquitectura.
+- Lidera la estrategia, diseño e implantación de soluciones
 
 
 **Julian Picón:**
