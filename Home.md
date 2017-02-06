@@ -36,7 +36,7 @@ Lidera la estrategia, diseño e implantación de soluciones
 ***
 
 
-### **Julian Picón** 
+### **Julián Picón** 
 
 ![](https://avatars0.githubusercontent.com/u/24499353?v=3&u=14c93695d653dc6ee43d91bf3c1e3e1dc5a7390c&s=140) 
 * **Rol:** Líder del desarrollo de activos/administración de la configuración.
