@@ -1,4 +1,4 @@
-# Welcome to the **iT_Shirt** wiki!
+## Welcome to the **iT_Shirt** wiki!
 
 
 Nombre del grupo: **iCustomize**
@@ -6,7 +6,7 @@ Nombre del grupo: **iCustomize**
 Nombre del proyecto: **iT_Shirt**
 
 
-# **Integrantes**
+## **Integrantes**
 
 **Daniel Bohórquez**
 Foto:
