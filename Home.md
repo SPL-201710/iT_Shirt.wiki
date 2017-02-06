@@ -9,14 +9,14 @@ Nombre del proyecto: **iT_Shirt**
 
 ## **Integrantes**
 ### **Daniel Bohórquez** 
-![](https://scontent.xx.fbcdn.net/v/t1.0-9/16427317_10155061024040719_5649259320763039773_n.jpg?oh=c06a0564afc2e0e56b42d72ec1639726&oe=5910325D)
+![](https://scontent.xx.fbcdn.net/v/t1.0-9/16473242_10155061030945719_6476539429313214258_n.jpg?oh=25b0e515877969cfa6062e34b44242c8&oe=593EBE4A)
 * **Biografía:**
 Ingeniero de Sistemas, estudiante de maestría de ingeniería de software en la universidad de los Andes, trabajó en desarrollo de software en Global Hitss, apasionado de los videojuegos de estrategia. (Un párrafo? o,0'),
 * **Rol:** Líder del grupo/administración de la configuración.
-* **Responsabilidades:**
-    -Velar por los intereses del grupo.
-    -Aplicar estrategias de desarrollo con enfoque empresarial.
-    -Retroalimentación de resultados.
+* **Responsabilidades:**  
+Velar por los intereses del grupo.
+Aplicar estrategias de desarrollo con enfoque empresarial.
+Retroalimentación de resultados.
 
 
 ***
