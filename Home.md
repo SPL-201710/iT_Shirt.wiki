@@ -27,8 +27,10 @@ Responsabilidades:
 - Desarrolla arquitecturas de soluciones, estrategias y planes de prueba.
 - Lidera la estrategia, diseño e implantación de soluciones
 
-**Julian Picón:**
-Rol: Líder de activos/administración de la configuración.
+**Julian Picón:** 
+* **Rol:** Líder de activos/administración de la configuración.
+* **Biografía:** Ingeniero de Sistemas, enfocado en el desarrollo de software, con experiencia de 3 años y certificado en el lenguaje de programación Java.
+* **Responsabilidades:**  
 
 **Fabian Triana:**
 Rol: **Líder de producto/administración de la configuración**.
