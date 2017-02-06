@@ -64,7 +64,7 @@ Lidera la estrategia, diseño e implantación de soluciones
  
 ## **Familia de productos**
 
-La familia **iT_Shirt** cuenta con la siguiente familia de productos:
+La familia **iT_Shirt** cuenta con la siguiente variedad de productos:
 
 * **Básico:** Incluye todos los requerimientos Core.
 * **Empresarial:** Incluye todos los requerimientos Core y Opcionales.
