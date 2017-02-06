@@ -63,6 +63,14 @@ Lidera la estrategia, diseño e implantación de soluciones
  
 ## **Familia de productos**
 
+La familia **iT_Shirt** cuenta con la siguiente familia de productos:
+
+* **Básico:** Incluye todos los requerimientos Core.
+* **Empresarial:** Incluye todos los requerimientos Core y Opcionales.
+* **Premium:** Incluye todos los requerimientos Core, Opcionales y propuestas.
+
+Ver mayor información de cada familia de productos en el archivo: [Productos de Software](https://docs.google.com/spreadsheets/d/1c-2haof-uAXFkuQ5J77SCsRR7P5mwqZ-UxlpjWz-_6k/edit#gid=0)
+
 ## **Metodología de desarrollo**
 
 Scrum
