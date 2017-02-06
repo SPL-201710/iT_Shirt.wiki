@@ -61,8 +61,10 @@ Lidera la estrategia, diseño e implantación de soluciones
     - Identificar problemas con la reutilización de los artefactos.
     - Dar retroalimentación sobre modificaciones y/o creación de nuevos activos. 
  
+## **Familia de productos**
 
-Presentación de la familia de productos incluyendo los nuevos elementos encontrados a partir del ejercicio de canvas
-Metodología de desarrollo:
-Scrum 
-Calendario de actividades
+## **Metodología de desarrollo**
+
+Scrum
+
+## **Cronograma de actividades**
