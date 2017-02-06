@@ -11,10 +11,11 @@ Nombre del proyecto: **iT_Shirt**
 
 **Daniel Bohórquez**
 Foto:
-**Biografía: **
+* **Biografía:**
 Ingeniero de Sistemas, estudiante de maestría, trabajo en desarrollo de software,  (Un párrafo? o,0'),
-Rol: Líder del grupo/administración de la configuración.
-Responsabilidades: Muchas ¬¬'
+* **Rol:** Líder del grupo/administración de la configuración.
+* **Responsabilidades:** 
+Muchas ¬¬'
 
 
 ***
