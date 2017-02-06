@@ -15,13 +15,13 @@ Responsabilidades: Muchas ¬¬'
 
 
 **Germán Chica:**
-Foto:
+* **Foto:**
 https://drive.google.com/open?id=0B-9XlNw7iAExZGEzMlNCYlFnelk
-**Biografía: **
+* **Biografía:**
 Ingeniero de Sistemas, estudiante de maestría de ingeniería de software. Trabajó en desarrollo de software durante 2 años.
 Actualmente realiza el mantenimiento y soporte del sistema de administración de inventario (SARFI) de la secretaria distrital de salud SDS.
-Rol: Líder de la arquitectura/administración de la configuración.
-Responsabilidades: 
+* **Rol:** Líder de la arquitectura/administración de la configuración.
+* **Responsabilidades:** 
 - Evalúa soluciones técnicas.
 - Desarrolla requerimientos de usuarios y decisiones de arquitectura.
 - Desarrolla arquitecturas de soluciones, estrategias y planes de prueba.
