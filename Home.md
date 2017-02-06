@@ -8,7 +8,6 @@ Nombre del proyecto: **iT_Shirt**
 Integrantes:
 **Daniel Bohórquez**
 Foto:
-![](D:\Desktop\Foto_personal)
 **Biografía: **
 Ingeniero de Sistemas, estudiante de maestría, trabajo en desarrollo de software,  (Un párrafo? o,0'),
 Rol: Líder del grupo/administración de la configuración.
@@ -17,6 +16,7 @@ Responsabilidades: Muchas ¬¬'
 
 **Germán Chica:**
 Foto:
+https://drive.google.com/open?id=0B-9XlNw7iAExZGEzMlNCYlFnelk
 **Biografía: **
 Ingeniero de Sistemas, estudiante de maestría de ingeniería de software. Trabajó en desarrollo de software durante 2 años.
 Actualmente realiza el mantenimiento y soporte del sistema de administración de inventario (SARFI) de la secretaria distrital de salud SDS.
