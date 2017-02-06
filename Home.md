@@ -1,17 +1,22 @@
-Welcome to the iT_Shirt wiki!
+# Welcome to the **iT_Shirt** wiki!
 
 
 Nombre del grupo: **iCustomize**
 
 Nombre del proyecto: **iT_Shirt**
 
-Integrantes:
+
+# **Integrantes**
+
 **Daniel Bohórquez**
 Foto:
 **Biografía: **
 Ingeniero de Sistemas, estudiante de maestría, trabajo en desarrollo de software,  (Un párrafo? o,0'),
 Rol: Líder del grupo/administración de la configuración.
 Responsabilidades: Muchas ¬¬'
+
+
+***
 
 
 **Germán Chica:**
@@ -27,7 +32,11 @@ Desarrolla requerimientos de usuarios y decisiones de arquitectura.
 Desarrolla arquitecturas de soluciones, estrategias y planes de prueba.
 Lidera la estrategia, diseño e implantación de soluciones
 
-### **Julian Picón:** 
+
+***
+
+
+### **Julian Picón** 
 
 ![](https://avatars0.githubusercontent.com/u/24499353?v=3&u=14c93695d653dc6ee43d91bf3c1e3e1dc5a7390c&s=140) 
 * **Rol:** Líder del desarrollo de activos/administración de la configuración.
@@ -36,6 +45,10 @@ Lidera la estrategia, diseño e implantación de soluciones
   - Velar por la calidad de los activos de la línea. 
   - Definir los esquemas de pruebas de los activos individuales. 
   - Utilizar las habilidades y capacidades de los integrantes del grupo en la participación de estas actividades.
+
+
+***
+
 
 **Fabian Triana:**
 Rol: **Líder de producto/administración de la configuración**.
