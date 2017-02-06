@@ -11,7 +11,7 @@ Nombre del proyecto: **iT_Shirt**
 
 **Daniel Bohórquez**
 * **Foto:**
-![](https://scontent.xx.fbcdn.net/v/t1.0-9/205626_5701270718_9511_n.jpg?oh=a085fb1aa4ce594d4f17a1cef2116142&oe=59122449)=250x250
+![](https://drive.google.com/open?id=0ByndpeZOYHDqeEdhODVqemRrMTA)
 * **Biografía:**
 Ingeniero de Sistemas, estudiante de maestría de ingeniería de software en la universidad de los Andes, trabajó en desarrollo de software en Global Hitss, apasionado de los videojuegos de estrategia. (Un párrafo? o,0'),
 * **Rol:** Líder del grupo/administración de la configuración.
