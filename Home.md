@@ -42,9 +42,9 @@ Lidera la estrategia, diseño e implantación de soluciones
 * **Rol:** Líder del desarrollo de activos/administración de la configuración.
 * **Biografía:** Ingeniero de Sistemas, enfocado en el desarrollo de software, con experiencia de 3 años y certificado en el lenguaje de programación Java. Actualmente se encuentra laborando como Ingeniero Desarrollador en el ICFES.
 * **Responsabilidades:**  
-  - Velar por la calidad de los activos de la línea. 
-  - Definir los esquemas de pruebas de los activos individuales. 
-  - Utilizar las habilidades y capacidades de los integrantes del grupo en la participación de estas actividades.
+    - Velar por la calidad de los activos de la línea. 
+    - Definir los esquemas de pruebas de los activos individuales. 
+    - Utilizar las habilidades y capacidades de los integrantes del grupo en la participación de estas actividades.
 
 
 ***
@@ -55,6 +55,11 @@ Lidera la estrategia, diseño e implantación de soluciones
 ![](https://avatars3.githubusercontent.com/u/8502288?v=3&u=c9ca12661d7b225d92a6746e01fac130aa8f1277&s=200)
 * **Rol:** **Líder de producto/administración de la configuración**.
 * **Biografía:** Ingeniero de Sistemas, estudiante de maestría, desarrollador de software con dos años de experiencia en el sector público, aficionado de la tecnología y la innovación.
+
+* **Responsabilidades:**
+    - Velar por la máxima reutilización de artefactos de la línea.
+    - Identificar problemas con la reutilización de los artefactos.
+    - Dar retroalimentación sobre modificaciones y/o creación de nuevos activos. 
  
 
 Presentación de la familia de productos incluyendo los nuevos elementos encontrados a partir del ejercicio de canvas
