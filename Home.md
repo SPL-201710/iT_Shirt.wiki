@@ -78,3 +78,5 @@ Ver mayor información de cada familia de productos en el archivo: [Productos de
 Scrum
 
 ## **Cronograma de actividades**
+
+https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0B4QZID4DxZ2KYU9rcF96YXNMZUk#
