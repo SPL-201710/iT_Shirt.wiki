@@ -14,9 +14,9 @@ Nombre del proyecto: **iT_Shirt**
 Ingeniero de Sistemas, estudiante de maestría de ingeniería de software en la universidad de los Andes, trabajó en desarrollo de software en Global Hitss, apasionado de los videojuegos de estrategia. (Un párrafo? o,0'),
 * **Rol:** Líder del grupo/administración de la configuración.
 * **Responsabilidades:**  
-Velar por los intereses del grupo.
-Aplicar estrategias de desarrollo con enfoque empresarial.
-Retroalimentación de resultados.
+   - Velar por los intereses del grupo.
+   - Aplicar estrategias de desarrollo con enfoque empresarial.
+   - Retroalimentación de resultados.
 
 
 ***
