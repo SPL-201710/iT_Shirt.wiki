@@ -23,7 +23,7 @@ Ingeniero de Sistemas, estudiante de maestría de ingeniería de software en la 
 
 
 **Germán Chica:**
-![](https://www.facebook.com/photo.php?fbid=2225332115427&set=a.1665558041425.89740.1311503695&type=3&source=11)
+![](https://fb-s-b-a.akamaihd.net/h-ak-xpa1/v/t1.0-9/270083_2225332115427_4506629_n.jpg?oh=4b7249e41130e1deb20cce021a82418c&oe=59413A6B&__gda__=1493146660_412a663119fb4c7ff0de27ea28bd8915)
 * **Biografía:**
 Ingeniero de Sistemas, estudiante de maestría de ingeniería de software. Trabajó en desarrollo de software durante 2 años.
 Actualmente realiza el mantenimiento y soporte del sistema de administración de inventario (SARFI) de la secretaria distrital de salud SDS.
