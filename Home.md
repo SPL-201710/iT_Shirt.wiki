@@ -24,7 +24,7 @@ Retroalimentación de resultados.
 
 **Germán Chica:**
 * **Foto:**
-![](https://drive.google.com/file/d/0B-9XlNw7iAExZGEzMlNCYlFnelk)
+![](https://www.facebook.com/photo.php?fbid=2225332115427&set=a.1665558041425.89740.1311503695&type=3&theater)
 * **Biografía:**
 Ingeniero de Sistemas, estudiante de maestría de ingeniería de software. Trabajó en desarrollo de software durante 2 años.
 Actualmente realiza el mantenimiento y soporte del sistema de administración de inventario (SARFI) de la secretaria distrital de salud SDS.
