@@ -78,5 +78,5 @@ Ver mayor información de cada familia de productos en el archivo: [Productos de
 Scrum
 
 ## **Cronograma de actividades**
-
 https://github.com/SPL-201710/iT_Shirt/blob/master/images/Crono_iT_Shirt.png
+![](https://github.com/SPL-201710/iT_Shirt/blob/master/images/Crono_iT_Shirt.png)
