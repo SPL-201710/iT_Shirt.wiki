@@ -10,6 +10,7 @@ Nombre del proyecto: **iT_Shirt**
 ## **Integrantes**
 ### **Daniel Bohórquez** 
 ![](https://scontent.xx.fbcdn.net/v/t1.0-9/16473242_10155061030945719_6476539429313214258_n.jpg?oh=25b0e515877969cfa6062e34b44242c8&oe=593EBE4A)
+![](https://github.com/SPL-201710/iT_Shirt/blob/master/images/dfb.jpg)
 * **Biografía:**
 Ingeniero de Sistemas, estudiante de maestría de ingeniería de software en la universidad de los Andes, trabajó en desarrollo de software en Global Hitss, apasionado de los videojuegos de estrategia. (Un párrafo? o,0'),
 * **Rol:** Líder del grupo/administración de la configuración.
