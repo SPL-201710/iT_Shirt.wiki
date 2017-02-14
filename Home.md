@@ -79,4 +79,4 @@ Scrum
 
 ## **Cronograma de actividades**
 
-https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0B4QZID4DxZ2KYU9rcF96YXNMZUk#
+https://github.com/SPL-201710/iT_Shirt/blob/master/images/Crono_iT_Shirt.png
