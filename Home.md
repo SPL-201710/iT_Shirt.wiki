@@ -79,3 +79,11 @@ Scrum
 
 ## **Cronograma de actividades**
 ![](https://github.com/SPL-201710/iT_Shirt/blob/master/images/Crono_iT_Shirt.png)
+## **Diagrama de Casos de Uso**
+![](https://github.com/SPL-201710/iT_Shirt/blob/master/images/CasosUso.png)
+## **Diagrama de Clases**
+![](https://github.com/SPL-201710/iT_Shirt/blob/master/images/Clases.png)
+## **Diagrama de Componentes**
+![](https://github.com/SPL-201710/iT_Shirt/blob/master/images/Componentes.png)
+## **Diagrama de Despliegue**
+![](https://github.com/SPL-201710/iT_Shirt/blob/master/images/Despliegue.png)
