@@ -72,7 +72,7 @@ La familia **iT_Shirt** cuenta con la siguiente variedad de productos:
 * **Premium:** Incluye todos los requerimientos Core, Opcionales y propuestas.
 
 ## **Presentación iCustomize**
-![](https://github.com/SPL-201710/iT_Shirt/blob/master/files/iCustomize.pdf)
+https://github.com/SPL-201710/iT_Shirt/blob/master/files/iCustomize.pdf
 
 ## **Metodología de desarrollo**
 
