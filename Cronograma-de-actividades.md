@@ -1,0 +1,1 @@
+![Cronograma](https://github.com/SPL-201710/iT_Shirt/raw/master/images/Crono_iT_Shirt.png)
