@@ -1,13 +1,6 @@
 ## Welcome to the **iT_Shirt** wiki!
 
 
-Nombre del grupo: **iCustomize**
-
-Nombre del proyecto: **iT_Shirt**
-
-![Logo](https://github.com/SPL-201710/iT_Shirt/blob/master/iT_Shirt.png)
-
-
 * [Integrantes](https://github.com/SPL-201710/iT_Shirt/wiki/Integrantes)
 * [Familia de Productos](https://github.com/SPL-201710/iT_Shirt/wiki/Familia-de-Productos)
 * [Presentación](https://github.com/SPL-201710/iT_Shirt/wiki/Presentaci%C3%B3n-iCustomize)
