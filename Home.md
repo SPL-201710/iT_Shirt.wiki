@@ -14,14 +14,7 @@ Nombre del proyecto: **iT_Shirt**
 * [Metodología de Desarrollo](https://github.com/SPL-201710/iT_Shirt/wiki/Metodolog%C3%ADa-de-Desarrollo)
 * [Cronograma de actividades](https://github.com/SPL-201710/iT_Shirt/wiki/Cronograma-de-actividades)
 * [Diagrama de casos de uso](https://github.com/SPL-201710/iT_Shirt/wiki/Diagrama-de-Casos-de-Uso)
-
-## **Cronograma de actividades**
-![](https://github.com/SPL-201710/iT_Shirt/blob/master/images/Crono_iT_Shirt.png)
-## **Diagrama de Casos de Uso**
-![](https://github.com/SPL-201710/iT_Shirt/blob/master/images/CasosUso.png)
-## **Diagrama de Clases**
-![](https://github.com/SPL-201710/iT_Shirt/blob/master/images/Clases.png)
-## **Diagrama de Componentes**
-![](https://github.com/SPL-201710/iT_Shirt/blob/master/images/Componentes.png)
-## **Diagrama de Despliegue**
-![](https://github.com/SPL-201710/iT_Shirt/blob/master/images/Despliegue.png)
+* [Diagrama de clases](https://github.com/SPL-201710/iT_Shirt/wiki/Diagrama-de-clases)
+* [Diagrama de componentes](https://github.com/SPL-201710/iT_Shirt/wiki/Diagrama-de-componentes)
+* [Diagrama de despliegue](https://github.com/SPL-201710/iT_Shirt/wiki/Diagrama-de-despliegue)
+* [Matriz de subsistemas](https://github.com/SPL-201710/iT_Shirt/wiki/Matriz-de-subsistemas)
