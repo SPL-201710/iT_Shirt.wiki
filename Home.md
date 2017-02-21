@@ -6,6 +6,7 @@
 * [Presentación](https://github.com/SPL-201710/iT_Shirt/wiki/Presentaci%C3%B3n-iCustomize)
 * [Metodología de Desarrollo](https://github.com/SPL-201710/iT_Shirt/wiki/Metodolog%C3%ADa-de-Desarrollo)
 * [Cronograma de actividades](https://github.com/SPL-201710/iT_Shirt/wiki/Cronograma-de-actividades)
+* [Características core y opcionales](https://github.com/SPL-201710/iT_Shirt/wiki/Caracter%C3%ADsticas-core-y-opcionales)
 * [Diagrama de casos de uso](https://github.com/SPL-201710/iT_Shirt/wiki/Diagrama-de-Casos-de-Uso)
 * [Diagrama de clases](https://github.com/SPL-201710/iT_Shirt/wiki/Diagrama-de-clases)
 * [Diagrama de componentes](https://github.com/SPL-201710/iT_Shirt/wiki/Diagrama-de-componentes)
