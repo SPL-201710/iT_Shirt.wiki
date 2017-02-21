@@ -12,6 +12,8 @@ Nombre del proyecto: **iT_Shirt**
 * [Familia de Productos](https://github.com/SPL-201710/iT_Shirt/wiki/Familia-de-Productos)
 * [Presentación](https://github.com/SPL-201710/iT_Shirt/wiki/Presentaci%C3%B3n-iCustomize)
 * [Metodología de Desarrollo](https://github.com/SPL-201710/iT_Shirt/wiki/Metodolog%C3%ADa-de-Desarrollo)
+* [Cronograma de actividades](https://github.com/SPL-201710/iT_Shirt/wiki/Cronograma-de-actividades)
+* [Diagrama de casos de uso](https://github.com/SPL-201710/iT_Shirt/wiki/Diagrama-de-Casos-de-Uso)
 
 ## **Cronograma de actividades**
 ![](https://github.com/SPL-201710/iT_Shirt/blob/master/images/Crono_iT_Shirt.png)
