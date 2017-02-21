@@ -19,8 +19,7 @@ Nombre del proyecto: **iT_Shirt**
 https://github.com/SPL-201710/iT_Shirt/blob/master/files/iCustomize.pdf
 
 ## **Metodología de desarrollo**
-
-Scrum
+[Metodología de Desarrollo](https://github.com/SPL-201710/iT_Shirt/wiki/Metodolog%C3%ADa-de-Desarrollo)
 
 ## **Cronograma de actividades**
 ![](https://github.com/SPL-201710/iT_Shirt/blob/master/images/Crono_iT_Shirt.png)
