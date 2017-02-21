@@ -7,18 +7,10 @@ Nombre del proyecto: **iT_Shirt**
 
 ![iT_Shirt](https://github.com/SPL-201710/iT_Shirt/blob/master/iT_Shirt.jpg)
 
-## **Integrantes**
 
 [Integrantes](https://github.com/SPL-201710/iT_Shirt/wiki/Integrantes)
- 
-## **Familia de productos**
-
 [Familia de Productos](https://github.com/SPL-201710/iT_Shirt/wiki/Familia-de-Productos)
-
-## **Presentación iCustomize**
-https://github.com/SPL-201710/iT_Shirt/blob/master/files/iCustomize.pdf
-
-## **Metodología de desarrollo**
+[Presentación](https://github.com/SPL-201710/iT_Shirt/wiki/Presentaci%C3%B3n-iCustomize)
 [Metodología de Desarrollo](https://github.com/SPL-201710/iT_Shirt/wiki/Metodolog%C3%ADa-de-Desarrollo)
 
 ## **Cronograma de actividades**
