@@ -1,1 +1,1 @@
-![DC](https://github.com/SPL-201710/iT_Shirt/raw/master/images/Componentes.png)
+![DC](https://github.com/SPL-201710/iT_Shirt/raw/master/images/Componentes_v2.png)
