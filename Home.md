@@ -5,7 +5,7 @@ Nombre del grupo: **iCustomize**
 
 Nombre del proyecto: **iT_Shirt**
 
-![iT_Shirt](https://github.com/SPL-201710/iT_Shirt/blob/master/iT_Shirt.jpg)
+![Logo](https://github.com/SPL-201710/iT_Shirt/blob/master/iT_Shirt.png)
 
 
 * [Integrantes](https://github.com/SPL-201710/iT_Shirt/wiki/Integrantes)
