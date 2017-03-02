@@ -2,7 +2,7 @@
 ### **Daniel Bohórquez** 
 ![](https://github.com/SPL-201710/iT_Shirt/blob/master/images/dfb.jpg)
 * **Biografía:**
-Ingeniero de Sistemas, estudiante de maestría de ingeniería de software en la universidad de los Andes, trabajó en desarrollo de software en Global Hitss, apasionado de los videojuegos de estrategia. (Un párrafo? o,0'),
+Ingeniero de Sistemas, estudiante de maestría de ingeniería de software en la universidad de los Andes, trabajó en desarrollo de software en Global Hitss, apasionado de los videojuegos de estrategia.
 * **Rol:** Líder del grupo/administración de la configuración.
 * **Responsabilidades:**  
    - Velar por los intereses del grupo.
