@@ -4,7 +4,7 @@ La familia **iT_Shirt** cuenta con la siguiente variedad de productos:
 
 * **Básico:** Incluye todos los requerimientos Core.
 * **Empresarial:** Incluye todos los requerimientos Core y Opcionales.
-* **Premium:** Incluye todos los requerimientos Core, Opcionales y propuestas.
+* **Premium:** Incluye todos los requerimientos Core, Opcionales y propuestas premium.
 ***
 ![Familia de productos It_Shirt1](https://github.com/SPL-201710/iT_Shirt/raw/master/images/F1.png)
 ![Familia de productos It_Shirt2](https://github.com/SPL-201710/iT_Shirt/raw/master/images/F2.png)
