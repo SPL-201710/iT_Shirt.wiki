@@ -13,4 +13,4 @@
 * [Diagrama de componentes](https://github.com/SPL-201710/iT_Shirt/wiki/Diagrama-de-componentes)
 * [Diagrama de despliegue](https://github.com/SPL-201710/iT_Shirt/wiki/Diagrama-de-despliegue)
 * [Matriz de subsistemas](https://github.com/SPL-201710/iT_Shirt/wiki/Matriz-de-subsistemas)
-* [Diagrama de Variabilidad](https://github.com/SPL-201710/iT_Shirt/wiki/Diagrama-de-variabilidad)
+* [Diagramas de Variabilidad](https://github.com/SPL-201710/iT_Shirt/wiki/Diagrama-de-variabilidad)
