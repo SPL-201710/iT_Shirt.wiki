@@ -3,7 +3,7 @@
 
 * [Integrantes](https://github.com/SPL-201710/iT_Shirt/wiki/Integrantes)
 * [Familia de productos](https://github.com/SPL-201710/iT_Shirt/wiki/Familia-de-Productos)
-* [Presentaciones](https://github.com/SPL-201710/iT_Shirt/blob/master/files/iCustomize.pdf)
+* [Presentaciones](https://github.com/SPL-201710/iT_Shirt/wiki/Lista-de-Presentaciones)
 * [Metodología de Desarrollo](https://github.com/SPL-201710/iT_Shirt/wiki/Metodolog%C3%ADa-de-Desarrollo)
 * [Cronograma de actividades](https://github.com/SPL-201710/iT_Shirt/wiki/Cronograma-de-actividades)
 * [Características core y opcionales](https://github.com/SPL-201710/iT_Shirt/wiki/Caracter%C3%ADsticas-core-y-opcionales)
